@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background-color: #03040a;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Rajdhani', 'Segoe UI', sans-serif;
+  color: #eef2fb;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Cinzel', 'Orbitron', serif;
+  letter-spacing: 0.03em;
+}
+
+canvas {
+  touch-action: none;
+}
+
+/* ---------- Luxurious glass panels ---------- */
+.glass-panel {
+  background: linear-gradient(160deg, rgba(13, 20, 36, 0.78), rgba(7, 11, 22, 0.85));
+  border: 1px solid rgba(212, 175, 106, 0.18);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.glass-panel-accent {
+  background: linear-gradient(160deg, rgba(13, 20, 36, 0.78), rgba(7, 11, 22, 0.85));
+  border: 1px solid rgba(79, 182, 255, 0.28);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(212, 175, 106, 0.6), transparent);
+}
+
+.shimmer-text {
+  background: linear-gradient(90deg, #d4af6a 0%, #f0d8a8 25%, #d4af6a 50%, #f0d8a8 75%, #d4af6a 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 4s linear infinite;
+}
+
+/* ---------- Scrollbars ---------- */
+::-webkit-scrollbar { width: 7px; height: 7px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 106, 0.35);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover { background: rgba(212, 175, 106, 0.6); }
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ---------- Mission-control grid backdrop ---------- */
+.mission-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(212, 175, 106, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(212, 175, 106, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse 60% 50% at 50% 40%, black 40%, transparent 85%);
+}
+
+/* ---------- Slow orbiting rings (hero logo) ---------- */
+.orbit-ring {
+  position: absolute;
+  border-radius: 999px;
+  border: 1px solid rgba(212, 175, 106, 0.22);
+}
+.orbit-ring::after {
+  content: '';
+  position: absolute;
+  top: -3px;
+  left: 50%;
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  border-radius: 999px;
+  background: #6fe3ff;
+  box-shadow: 0 0 8px 2px rgba(111, 227, 255, 0.7);
+}
+.orbit-spin-slow { animation: spin 18s linear infinite; }
+.orbit-spin-slower { animation: spin 28s linear infinite reverse; }
+
+/* Loading spinner for the globe */
+.loader-ring {
+  border: 2px solid rgba(212, 175, 106, 0.15);
+  border-top-color: #d4af6a;
+  border-radius: 999px;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
