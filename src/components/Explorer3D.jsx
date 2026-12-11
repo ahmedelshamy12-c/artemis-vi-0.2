@@ -83,6 +83,7 @@ export default function Explorer3D({ onObjectSelect, onOpenStory, initialPlanet 
 
   const handleOpenStory = useCallback(
     (obj) => {
+      setSelectedObject(null);
       onOpenStory && onOpenStory(obj);
     },
     [onOpenStory]

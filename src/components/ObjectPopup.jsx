@@ -21,9 +21,11 @@ export default function ObjectPopup({ object, onClose, onOpenStory }) {
           animate={{ opacity: 1, x: 0 }}
           exit={{ opacity: 0, x: -24 }}
           transition={{ type: 'spring', stiffness: 320, damping: 30 }}
-          className="absolute bottom-6 left-4 z-[1000] w-[300px] rounded-xl overflow-hidden glass-panel-accent shadow-panel"
+          role="region"
+          aria-label={`${object.name} details`}
+          className="!absolute top-4 right-4 z-[1050] flex max-h-[calc(100%-2rem)] w-[min(360px,calc(100vw-2rem))] flex-col overflow-y-auto rounded-xl glass-panel-accent shadow-panel"
         >
-          <div className="relative h-28 w-full bg-space-deep overflow-hidden">
+          <div className="relative h-36 w-full shrink-0 overflow-hidden bg-space-deep">
             <img
               src={object.image}
               alt={object.name}
@@ -38,40 +40,60 @@ export default function ObjectPopup({ object, onClose, onOpenStory }) {
               Image unavailable
             </div>
             <div className="absolute inset-0 bg-gradient-to-t from-space-black/90 via-transparent to-transparent" />
-            <span className={`absolute top-2 right-2 text-[10px] px-2 py-0.5 rounded-full border ${accuracyLabel.color}`}>
+            <span className={`absolute top-2 right-2 rounded-full border px-2.5 py-1 text-xs font-semibold ${accuracyLabel.color}`}>
               {accuracyLabel.text}
             </span>
             <button
               onClick={onClose}
               aria-label="Close"
-              className="absolute top-2 left-2 w-6 h-6 rounded-full bg-black/50 text-white/80 hover:text-white flex items-center justify-center text-xs"
+              className="absolute left-2 top-2 flex h-8 w-8 items-center justify-center rounded-full border border-white/20 bg-black/70 text-sm text-white hover:bg-black"
             >
               ✕
             </button>
           </div>
 
-          <div className="p-3 space-y-1.5">
-            <h3 className="font-display text-sm text-white leading-snug">{object.name}</h3>
-            <p className="text-xs text-accent-cyan">{object.mission}</p>
+          <div className="space-y-3 p-4">
+            <div className="space-y-1">
+              <h3 className="font-display text-lg leading-snug text-white">{object.name}</h3>
+              <p className="break-words text-sm leading-snug text-accent-cyan">{object.mission}</p>
+            </div>
 
-            <div className="grid grid-cols-2 gap-x-2 gap-y-1 text-[11px] text-slate-400 pt-1">
-              <span>Planet: <span className="text-slate-200">{object.planet}</span></span>
-              <span>Type: <span className="text-slate-200">{object.type}</span></span>
-              <span>Arrived: <span className="text-slate-200">{object.arrivalDate}</span></span>
-              <span className="truncate" title={`${object.latitude}, ${object.longitude}`}>
-                Coords: <span className="text-slate-200">{object.latitude.toFixed(2)}, {object.longitude.toFixed(2)}</span>
-              </span>
+            <div className="grid grid-cols-2 gap-2 text-sm">
+              <Detail label="Planet" value={object.planet} />
+              <Detail label="Type" value={object.type} />
+              <Detail label="Arrived" value={object.arrivalDate} />
+              <Detail
+                label="Coordinates"
+                value={`${object.latitude.toFixed(2)}, ${object.longitude.toFixed(2)}`}
+              />
             </div>
 
             <button
               onClick={() => onOpenStory(object)}
-              className="w-full mt-2 py-1.5 rounded-lg bg-gold/15 border border-gold/40 text-gold-light text-xs font-display tracking-wide hover:bg-gold/25 transition"
+              className="w-full rounded-lg border border-gold/40 bg-gold/15 py-2.5 text-sm font-display tracking-wide text-gold-light transition hover:bg-gold/25"
             >
               Explore Full Story →
             </button>
+            <a
+              href={object.sourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block w-full rounded-lg border border-white/15 bg-white/5 py-2.5 text-center text-sm text-slate-200 transition hover:bg-white/10"
+            >
+              Open Official Mission Source ↗
+            </a>
           </div>
         </motion.div>
       )}
     </AnimatePresence>
+  );
+}
+
+function Detail({ label, value }) {
+  return (
+    <div className="min-w-0 rounded-lg border border-white/10 bg-black/25 px-2.5 py-2">
+      <p className="text-xs uppercase tracking-wide text-slate-400">{label}</p>
+      <p className="break-words text-sm leading-snug text-white">{value}</p>
+    </div>
   );
 }

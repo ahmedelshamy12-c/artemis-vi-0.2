@@ -37,7 +37,7 @@ const FEATURES = [
 
 export default function Home() {
   return (
-    <div className="relative w-full min-h-full overflow-y-auto">
+    <div className="relative w-full h-full overflow-y-auto">
       <div className="starfield fixed" />
       <div className="mission-grid fixed pointer-events-none" />
 

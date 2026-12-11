@@ -24,7 +24,7 @@ export default function Contact() {
     'w-full bg-space-panel/60 border border-space-border rounded-lg px-3 py-2 text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-gold/40 focus:border-gold/50 transition';
 
   return (
-    <div className="relative w-full min-h-full overflow-y-auto">
+    <div className="relative w-full h-full overflow-y-auto">
       <div className="relative z-10 max-w-xl mx-auto px-6 py-14">
         <motion.div
           initial={{ opacity: 0, y: 12 }}

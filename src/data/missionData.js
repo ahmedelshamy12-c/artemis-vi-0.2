@@ -22,7 +22,7 @@
  *  image               NASA/JPL public-domain image URL (may be a placeholder
  *                       if a stable direct link is not guaranteed; the UI
  *                       degrades gracefully if the image fails to load)
- *  sourceUrl           official NASA/JPL/USGS reference for the data
+ *  sourceUrl           official mission-agency or NASA archive reference
  *  coordinateAccuracy  'confirmed' (precisely located, e.g. via orbital imaging)
  *                       | 'approximate' (published landing-ellipse / best estimate)
  *  videoUrl            OPTIONAL per-object override. Every object's "Watch
@@ -325,7 +325,7 @@ export const missionData = [
     description:
       'Before 1966, scientists feared the Moon was covered in a deep ocean of quicksand-like dust that would swallow any spacecraft. Luna 9 shattered that fear by performing the first-ever soft landing on another world, unfolding its metallic petals to beam back the first ground-level view of the lunar surface — proving the ground was firm enough to support a spacecraft.',
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Luna%209%20Space%20Probe.jpg',
-    sourceUrl: 'https://en.wikipedia.org/wiki/Luna_9',
+    sourceUrl: 'https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html',
     coordinateAccuracy: 'approximate',
   },
   {
@@ -341,7 +341,7 @@ export const missionData = [
     description:
       "These robotic scouts were the unsung pathfinders for Project Apollo, touching down quietly across lunar plains to test soil strength and extreme temperatures, verifying the lunar surface's bearing strength and paving a safe road for human boots. Marker shown at the Surveyor 1 site, the first of the series.",
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Surveyor%203-Apollo%2012.jpg',
-    sourceUrl: 'https://en.wikipedia.org/wiki/Surveyor_program',
+    sourceUrl: 'https://nssdc.gsfc.nasa.gov/planetary/lunar/surveyor.html',
     coordinateAccuracy: 'approximate',
   },
   {
@@ -357,7 +357,7 @@ export const missionData = [
     description:
       "Apollo astronauts left behind electronic 'ears and eyes' to monitor the Moon's pulse long after departure, recording moonquakes, solar wind, and heat flow, while their optical mirrors still bounce Earth laser beams today for hyper-precise Earth-Moon distance measurements. Marker shown at the Apollo 15 site, one of several ALSEP deployments.",
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Apollo%2015%20Lunar%20Rover%20final%20resting%20place.jpg',
-    sourceUrl: 'https://en.wikipedia.org/wiki/Apollo_Lunar_Surface_Experiments_Package',
+    sourceUrl: 'https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo.html',
     coordinateAccuracy: 'approximate',
   },
   {
@@ -373,7 +373,7 @@ export const missionData = [
     description:
       'Looking like a wheeled bathtub, Lunokhod 1 was the first remote-controlled rover on another world, roaming for nearly a year and mapping lunar terrain and soil strength before disappearing from tracking until rediscovered decades later by the Lunar Reconnaissance Orbiter.',
     image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sinus%20Iridum%2C%20Chang'e%203%20%26%20Lunokhod%201%20landing%20sites.png",
-    sourceUrl: 'https://en.wikipedia.org/wiki/Lunokhod_1',
+    sourceUrl: 'https://nssdc.gsfc.nasa.gov/planetary/lunar/lunarussr.html',
     coordinateAccuracy: 'confirmed',
   },
   {
@@ -389,7 +389,7 @@ export const missionData = [
     description:
       "The ambitious sibling of Lunokhod 1 sprinted across 39 kilometers — an off-world distance record that stood for decades — analyzing lunar dust and magnetic anomalies until dust coating its radiator caused it to overheat.",
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Lunokhod%202.jpg',
-    sourceUrl: 'https://en.wikipedia.org/wiki/Lunokhod_2',
+    sourceUrl: 'https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html',
     coordinateAccuracy: 'confirmed',
   },
   {
@@ -405,7 +405,7 @@ export const missionData = [
     description:
       "Ending a 37-year hiatus in soft lunar landings, China's Chang'e 3 delivered Yutu, which peered beneath the regolith using ground-penetrating radar to discover a completely new type of lunar basaltic rock.",
     image: "https://commons.wikimedia.org/wiki/Special:FilePath/Sinus%20Iridum%2C%20Chang'e%203%20%26%20Lunokhod%201%20landing%20sites.png",
-    sourceUrl: "https://en.wikipedia.org/wiki/Chang'e_3",
+    sourceUrl: 'https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html',
     coordinateAccuracy: 'confirmed',
   },
   {
@@ -421,7 +421,7 @@ export const missionData = [
     description:
       "Venturing into the mysterious far side hemisphere facing away from Earth, Chang'e 4 and Yutu-2 relayed communications via the Queqiao satellite and uncovered minerals believed to originate from the Moon's deep mantle.",
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Yutu-2%20%28cropped%29.jpg',
-    sourceUrl: "https://en.wikipedia.org/wiki/Chang'e_4",
+    sourceUrl: 'https://nssdc.gsfc.nasa.gov/planetary/lunar/lunar_artifact_impacts.html',
     coordinateAccuracy: 'confirmed',
   },
   {
@@ -437,7 +437,7 @@ export const missionData = [
     description:
       "In a triumphant milestone for India, Vikram nailed a historic landing near the South Pole, deploying Pragyan to confirm the detection of sulfur and measure the South Pole's surface temperature profile before entering lunar night slumber.",
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Chandrayaan-3%20Vikram%20lander%20image%20captured%20by%20Pragyan%20rover.jpg',
-    sourceUrl: 'https://en.wikipedia.org/wiki/Chandrayaan-3',
+    sourceUrl: 'https://www.isro.gov.in/Chandrayaan3.html',
     coordinateAccuracy: 'confirmed',
   },
   {
@@ -453,7 +453,7 @@ export const missionData = [
     description:
       "Nicknamed the 'Moon Sniper,' SLIM touched down within 10 meters of its exact target, demonstrating sub-10-meter pinpoint landing technology and proving future missions can safely land beside scientifically rich cliffs and craters.",
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/SLIM%20lander.jpg',
-    sourceUrl: 'https://en.wikipedia.org/wiki/SLIM_(spacecraft)',
+    sourceUrl: 'https://global.jaxa.jp/projects/sas/slim/',
     coordinateAccuracy: 'confirmed',
   },
   {
@@ -469,7 +469,7 @@ export const missionData = [
     description:
       'Ushering in the commercial lunar era, Odysseus became the first privately built spacecraft to soft-land on the Moon, gathering crucial data on plume-surface interactions and radio astronomy near the lunar South Pole.',
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Odysseus%20lunar%20lander.jpg',
-    sourceUrl: 'https://en.wikipedia.org/wiki/Odysseus_(spacecraft)',
+    sourceUrl: 'https://www.nasa.gov/news-release/nasa-tech-contributes-to-soft-moon-landing-agency-science-underway/',
     coordinateAccuracy: 'approximate',
   },
   {
@@ -485,7 +485,7 @@ export const missionData = [
     description:
       'Encased in giant airbags bouncing across Mars, Pathfinder deployed Sojourner — the first rover to ever drive on Mars — a microwave-sized explorer that inspected rounded pebbles shaped by ancient rushing rivers, proving the mobile rover concept.',
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Sojourner%20and%20Barnacle%20Bill.jpg',
-    sourceUrl: 'https://en.wikipedia.org/wiki/Mars_Pathfinder',
+    sourceUrl: 'https://science.nasa.gov/mission/mars-pathfinder/',
     coordinateAccuracy: 'confirmed',
   },
   {
@@ -501,7 +501,7 @@ export const missionData = [
     description:
       'Touching down in the Martian arctic, Phoenix used its robotic arm to trench into frozen ground, exposing bright white water ice just beneath the dust and detecting perchlorates in the soil, before winter ice crushed its solar arrays.',
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Phoenix%20Lander%20from%20HiRISE.JPG',
-    sourceUrl: 'https://en.wikipedia.org/wiki/Phoenix_(spacecraft)',
+    sourceUrl: 'https://science.nasa.gov/mission/mars-phoenix/',
     coordinateAccuracy: 'confirmed',
   },
   {
@@ -517,7 +517,7 @@ export const missionData = [
     description:
       "The 'Wright Brothers' moment on Mars. Built for just 5 test flights, Ingenuity shattered every expectation by flying 72 times as an aerial scout, proving powered flight is possible in Mars's thin atmosphere, before rotor damage retired the first off-world aircraft.",
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mars%20helicopter%20on%20sol%2046.png',
-    sourceUrl: 'https://en.wikipedia.org/wiki/Ingenuity_(helicopter)',
+    sourceUrl: 'https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/',
     coordinateAccuracy: 'approximate',
   },
   {
@@ -533,7 +533,7 @@ export const missionData = [
     description:
       "Making China the second nation to operate a rover on Mars, Zhurong traversed Utopia Planitia and uncovered hydrated minerals suggesting liquid water was active on Mars much more recently than scientists had expected.",
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Zhurong%20%28rover%29%20selfie.jpg',
-    sourceUrl: 'https://en.wikipedia.org/wiki/Zhurong_(rover)',
+    sourceUrl: 'https://www.cnsa.gov.cn/n6758823/n6758838/c6812123/content.html',
     coordinateAccuracy: 'confirmed',
   },
   {
@@ -549,7 +549,7 @@ export const missionData = [
     description:
       'Mars 3 became the first spacecraft in history to achieve a soft landing on the surface of Mars, touching down in the middle of a severe planet-wide dust storm and beaming back a ghostly image for just 14.5 seconds before falling silent.',
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mars%203.jpg',
-    sourceUrl: 'https://en.wikipedia.org/wiki/Mars_3',
+    sourceUrl: 'https://www.nasa.gov/sites/default/files/atoms/files/beyond-earth-tagged.pdf',
     coordinateAccuracy: 'approximate',
   },
   {
@@ -565,7 +565,7 @@ export const missionData = [
     description:
       'Mars 6 sacrificed itself to give scientists direct atmospheric pressure and temperature measurements during descent, transmitting entry data for 224 seconds until the exact millisecond it slammed into the terrain.',
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mars%206.jpg',
-    sourceUrl: 'https://en.wikipedia.org/wiki/Mars_6',
+    sourceUrl: 'https://science.nasa.gov/wp-content/uploads/2023/09/DSC_monograph24.pdf',
     coordinateAccuracy: 'approximate',
   },
   {
@@ -581,7 +581,7 @@ export const missionData = [
     description:
       'A 12-year mystery was solved when orbital cameras spotted Beagle 2 intact on Mars — revealing it had landed safely, but a solar panel failed to unfurl, blocking its antenna and silencing the British-led lander forever.',
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Beagle%202%20lander%20on%20Mars.jpg',
-    sourceUrl: 'https://en.wikipedia.org/wiki/Beagle_2',
+    sourceUrl: 'https://www.esa.int/Science_Exploration/Space_Science/Mars_Express_releases_Beagle_2',
     coordinateAccuracy: 'confirmed',
   },
   {
@@ -597,7 +597,7 @@ export const missionData = [
     description:
       'A sensor glitch tricked Schiaparelli into thinking it was near the ground, causing it to jettison its parachute too high and carve a fresh crater into the Martian plains — but it still returned critical calibration data for planetary parachutes and radar altimeters.',
     image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Schiaparelli%20EDM%20lander.jpg',
-    sourceUrl: 'https://en.wikipedia.org/wiki/Schiaparelli_EDM',
+    sourceUrl: 'https://exploration.esa.int/mars/47852-entry-descent-and-landing-demonstrator-module/',
     coordinateAccuracy: 'approximate',
   },
 

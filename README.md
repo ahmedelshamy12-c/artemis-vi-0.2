@@ -73,8 +73,10 @@ instead so the layout never looks broken.
 
 - **Drag** — orbit the camera around the planet
 - **Scroll / pinch** — zoom in and out
-- **Click a glowing marker** — opens a quick-view card
-- **"Explore Full Story"** — opens the full mission panel
+- **Click a glowing marker** — opens a quick-view card with an official source link
+- **"Explore Full Story"** — opens the full mission panel with mission status,
+  story, coordinates, and another source link
+- Source links open the relevant NASA or mission-agency page in a new tab
 - Bottom-right buttons: reset view, pause/resume rotation, show/hide
   markers, fullscreen
 
@@ -119,8 +121,8 @@ src/
   the host sends `Access-Control-Allow-Origin`, or textures will silently
   fail to load — see "Troubleshooting" below.)
 - Every **marker position** is a real lat/lon from `missionData.js`, each
-  tagged `confirmed` or `approximate` coordinate accuracy and linked to its
-  official NASA/JPL/USGS source.
+  tagged `confirmed` or `approximate` coordinate accuracy and linked to an
+  official NASA archive or mission-agency source.
 
 **Decorative only (clearly not scientific):**
 - The distant "solar system" behind the main globe (sun + a handful of

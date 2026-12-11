@@ -1,4 +1,5 @@
 import { motion, AnimatePresence } from 'framer-motion';
+import { createPortal } from 'react-dom';
 import MissionVideo from './MissionVideo';
 
 /**
@@ -8,7 +9,7 @@ import MissionVideo from './MissionVideo';
  * reuse or relocate it freely.
  */
 export default function ObjectDetailsCard({ object, onClose }) {
-  return (
+  return createPortal(
     <AnimatePresence>
       {object && (
         <>
@@ -75,13 +76,14 @@ export default function ObjectDetailsCard({ object, onClose }) {
                 rel="noopener noreferrer"
                 className="block text-center w-full py-2.5 rounded-lg bg-gold/15 border border-gold/40 text-gold-light text-sm font-display tracking-wide hover:bg-gold/25 transition"
               >
-                View Official NASA / JPL Source ↗
+                Open Official Mission Source ↗
               </a>
             </div>
           </motion.aside>
         </>
       )}
-    </AnimatePresence>
+    </AnimatePresence>,
+    document.body
   );
 }
 

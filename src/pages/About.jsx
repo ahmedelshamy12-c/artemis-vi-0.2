@@ -41,7 +41,7 @@ const SOURCES = [
 
 export default function About() {
   return (
-    <div className="relative w-full min-h-full overflow-y-auto">
+    <div className="relative w-full h-full overflow-y-auto">
       <div className="relative z-10 max-w-4xl mx-auto px-6 py-14 space-y-14">
         <motion.header
           initial={{ opacity: 0, y: 12 }}
