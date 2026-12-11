@@ -1,0 +1,5 @@
+{
+  "_readme": "Put your Supabase Project URL and anon public key here, then re-upload this folder. Every visitor then gets the shared chat without pasting anything. Until both values are filled in, the site stays in local demo mode.",
+  "url": "",
+  "key": ""
+}
